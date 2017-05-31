@@ -1,0 +1,1 @@
+In questa pagina è riportato il diagramma di gantt con il relativo schema
