@@ -13,7 +13,7 @@ Il progetto di cui si occupa questo elaborato è la progettazione e sviluppo, me
 * Progettazione: architettura di basso livello
 * Realizzazione: programma applicativo
 
-4.	Milestone
+### 4.	Milestone
 
 * Approvazione documento di pianificazione
 * Approvazione documento di progettazione esecutiva
@@ -44,4 +44,4 @@ Ambiente di sviluppo Unity 5.5.0f4
 Software di Project Management “ProjectLibre”
  
 ###8. Verifica avanzamento lavori e comunicazione
-Sarà utilizzato github settimanalmento per il controllo del procedimento del programma 
+Sarà utilizzato github settimanalmente per il controllo del procedimento del programma 
