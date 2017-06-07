@@ -43,5 +43,5 @@ Sono necessarie al progetto le seguenti risorse:
 Ambiente di sviluppo Unity 5.5.0f4
 Software di Project Management “ProjectLibre”
  
-###8. Verifica avanzamento lavori e comunicazione
+### 8. Verifica avanzamento lavori e comunicazione
 Sarà utilizzato github settimanalmente per il controllo del procedimento del programma 
